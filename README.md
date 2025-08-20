@@ -56,17 +56,6 @@ EXCHANGE_RATE_API_KEY=sua_chave_api_aqui
 - OkHttp para logging (em modo debug)
 - Gson para parsing de JSON
 
-## Estrutura do projeto
-
-```
-app/src/main/java/com/example/coinvert/
-├── MainActivity.kt          # Atividade principal
-└── ui/theme/               # Arquivos de tema
-    ├── Color.kt
-    ├── Theme.kt
-    └── Type.kt
-```
-
 ## Licença
 
 Este projeto é de código aberto e está disponível sob a licença MIT.
