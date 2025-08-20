@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coinvert- Conversor de Moedas</string>
+
+    <string name="amount_to_convert">Valor para conversão</string>
+    <string name="hint_enter_amount">Digite o valor</string>
+    <string name="label_from">De</string>
+    <string name="label_to">Para</string>
+    <string name="converted_amount">Valor convertido</string>
+
+    <string name="loading_converting">Convertendo...</string>
+
+    <string name="error_invalid_amount">Valor inválido</string>
+    <string name="error_api_failed">Erro: %s</string>
+    <string name="error_api_code">Erro: %d</string>
+    <string name="error_fetching_data">Erro ao obter dados</string>
+
+    <string-array name="currencies_base">
+        <item>BRL</item>
+        <item>USD</item>
+        <item>EUR</item>
+        <item>GBP</item>
+        <item>JPY</item>
+        <item>CAD</item>
+        <item>AUD</item>
+        <item>CHF</item>
+        <item>CNY</item>
+        <item>INR</item>
+    </string-array>
+
+    <string-array name="currencies_target">
+        <item>USD</item>
+        <item>BRL</item>
+        <item>EUR</item>
+        <item>GBP</item>
+        <item>JPY</item>
+        <item>CAD</item>
+        <item>AUD</item>
+        <item>CHF</item>
+        <item>CNY</item>
+        <item>INR</item>
+    </string-array>
+</resources> 
