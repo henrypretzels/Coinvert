@@ -17,8 +17,8 @@ Coinvert é um aplicativo de conversão de moedas que utiliza a API do [exchange
 
 1. Clone este repositório:
 ```bash
-git clone https://github.com/seu-usuario/coinvert.git
-cd coinvert
+git clone https://github.com/seu-usuario/Coinvert.git
+cd Coinvert
 ```
 
 2. Abra o projeto no Android Studio
